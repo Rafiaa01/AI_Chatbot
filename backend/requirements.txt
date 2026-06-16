@@ -1,0 +1,7 @@
+flask==3.1.0
+flask-cors==5.0.0
+openai==1.54.0
+duckduckgo-search==8.1.1
+requests
+pypdf>=6.0.0
+python-dotenv

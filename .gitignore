@@ -1,0 +1,18 @@
+# Flutter
+**/build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-depends
+.packages
+*.iml
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.db
+
+# Misc
+.DS_Store
+.idea/
+.env
